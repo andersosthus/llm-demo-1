@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guitar Exercise Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Guitar Exercise Trainer</h1>
+
+    <section class="controls">
+      <button id="startRecording">Start Recording</button>
+      <button id="stopRecording" disabled>Stop Recording</button>
+      <input id="sequenceName" type="text" placeholder="Exercise name" />
+      <button id="saveSequence" disabled>Save Exercise</button>
+      <button id="clearRecording" disabled>Clear Recording</button>
+      <button id="playRecording" disabled>Play Current</button>
+    </section>
+
+    <section>
+      <h2>6-String Fretboard (Open + 24 Frets, Natural Notes)</h2>
+      <div id="fretboard" class="fretboard"></div>
+    </section>
+
+    <section>
+      <h2>Current Recording</h2>
+      <ol id="recordingList" class="recording-list"></ol>
+    </section>
+
+    <section>
+      <h2>Saved Exercises</h2>
+      <ul id="savedSequences" class="saved-list"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
